@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Soal 3: Hitung Upah dengan Golongan</title>
+</head>
+<body>
+    <h2>Hitung Upah Karyawan Berdasarkan Golongan</h2>
+    <form action="soal3.php" method="post">
+        <label for="golongan">Pilih Golongan Karyawan:</label>
+        <select id="golongan" name="golongan" required>
+            <option value="A">Golongan A</option>
+            <option value="B">Golongan B</option>
+            <option value="C">Golongan C</option>
+            <option value="D">Golongan D</option>
+        </select><br><br>
+        <label for="jam_kerja">Masukkan Jumlah Jam Kerja (1 minggu):</label>
+        <input type="number" id="jam_kerja" name="jam_kerja" required>
+        <button type="submit">Hitung Upah</button>
+    </form>
+</body>
+</html>
